@@ -1,10 +1,45 @@
 # Machine Learning Engineer Nanodegree
 
 ## Capstone Proposal
-## Real or Not? NLP with Disaster Tweets Challenge
+## Real or Not? NLP with Disaster Tweets Challenge (Kaggle Competition)
 
 Molise Molefi  
 January 16, 2020
 
 ## Proposal
 ### Domain Background
+Twitter is a 'microblogging' system that allows people to send and receive short posts called tweets. It is a platform to connect with people and catch on on everything that is happening around us, either be the news, emergencies, blogs and extra. This provides and encourages communication between multiple parties and also informs the public about events that are around them and that may affect them.
+
+Twitter has approximately over 126 million daily users world wide. 6,000 tweets are tweeted every second, which corresponds to over 350,000 tweets sent per minute, 500 million tweets per day and around 200 billion tweets per year. Due to the high usage of Twitter and the ubiquitousness of smartphones, Twitter has become an important communication channel in times of emergency. People prefer to announce an emergency they’re observing in real-time on Twitter lebaka.Because of this, more agencies are interested in programatically monitoring Twitter (i.e. disaster relief organizations and news agencies).But, it’s not always clear whether a person’s words are actually announcing a disaster.
+
+### Problem Statement
+The goal of this project is to predict which tweets are about real disasters and which one’s aren’t. To solve the problem, I am going to use Natural Language Processing and Machine Learning techniques to develop a model that can classify real disasters from those that aren't. 
+
+### Datasets and Inputs
+This dataset was created by the company figure-eight and originally shared on their ‘Data For Everyone’ website. It contains 3 .csv files which are:
+* **train.csv** - the training set
+* **test.csv** - the test set
+* **sample_submission.csv** - a sample submission file in the correct format
+
+1. Train.csv and Test.csv Column names
+  * id - a unique identifier for each tweet
+  * text - the text of the tweet
+  * location - the location the tweet was sent from (may be blank)
+  * keyword - a particular keyword from the tweet (may be blank)
+  * target - in train.csv only, this denotes whether a tweet is about a real disaster (1) or not (0)
+
+2. Train.csv
+* Number of columns: 5
+* Number of rows: 7614
+
+3. Test.csv
+* Number of columns: 5
+* Number of rows: 3264
+
+4. Sample_submission.csv
+* The file is not important for the current project because it is used 
+
+
+The datasets can be found at Kaggle by following this [link](https://www.kaggle.com/c/nlp-getting-started/data)
+
+### Solution Statement
