@@ -37,9 +37,21 @@ This dataset was created by the company figure-eight and originally shared on th
 * Number of rows: 3264
 
 4. Sample_submission.csv
-* The file is not important for the current project because it is used 
+* The file is not important for the current project because it is used for model evaluation.
 
 
 The datasets can be found at Kaggle by following this [link](https://www.kaggle.com/c/nlp-getting-started/data)
 
 ### Solution Statement
+The proposed solution to this problem is to apply deep learning and Natural Language Processing techniques to process and classify the data(tweets) as **Real Disaster** or **Not Disaster**.
+
+Firstly, the tweets will be converted to lower case and tokenized into words. Then form a wordcloud based on the most occuring words. All tweets will be converted to numbers by using the index of the word in the wordcloud.
+Because we are dealing with a classification problem, a Fully-Connected Neural Network with an output layer with a  softmax activation function is going to be used for classification of tweets as real and unreal disasters.
+
+After training the model we are going to use the evaluation metrics described in later sections to analyse the performance of the model.
+
+### Benchmark Model
+
+### Evaluation Metrics
+Prediction results are going to be evaluated using F1 score between the predicted and expected answers. F1 which is a function of Precision and Recall that is used to test the accuracy of the model. It considers both the precision _p_ and the recall _r_ of the test to compute the score: _p_ is the number of correct positive results divided by the number of all positive results returned by the classifier, and _r_ is the number of correct positive results divided by the number of all relevant samples (all samples that should have been identified as positive).
+ 
