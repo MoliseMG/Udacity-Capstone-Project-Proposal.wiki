@@ -10,7 +10,7 @@ January 16, 2020
 ### Domain Background
 Twitter is a 'microblogging' system that allows people to send and receive short posts called tweets. It is a platform to connect with people and catch on on everything that is happening around us, either be the news, emergencies, blogs and many more. This provides and encourages communication between multiple parties and also informs the public about events that are around them and that may affect them.
 
-Twitter has approximately over 126 million daily users world wide. 6,000 tweets are tweeted every second, which corresponds to over 350,000 tweets sent per minute, 500 million tweets per day and around 200 billion tweets per year. Due to the high usage of Twitter and the ubiquitousness of smartphones, Twitter has become an important communication channel in times of emergency. People prefer to announce an emergency they’re observing in real-time on Twitter because their posts can reach many people instantly on Twitter. Because of this, more agencies are interested in programatically monitoring Twitter for disasters(i.e. disaster relief organizations and news agencies).But, it’s not always clear whether a person’s words are actually announcing a disaster.
+Twitter has approximately over 126 million daily users worldwide. 6,000 tweets are tweeted every second, which corresponds to over 350,000 tweets sent per minute, 500 million tweets per day and around 200 billion tweets per year. Due to the high usage of Twitter and the ubiquitousness of smartphones, Twitter has become an important communication channel in times of emergency. People prefer to announce an emergency they’re observing in real-time on Twitter because their posts can reach many people instantly on Twitter. Because of this, more agencies are interested in programatically monitoring Twitter for disasters(i.e. disaster relief organizations and news agencies).But, it’s not always clear whether a person’s words are actually announcing a disaster.
 
 ### Problem Statement
 The goal of this project is to predict which tweets are about real disasters and which one’s aren’t. To solve the problem, I am going to use Natural Language Processing and Machine Learning techniques to develop a model that can classify real disasters from unreal ones. 
@@ -45,7 +45,7 @@ The datasets can be found at Kaggle by following this [link](https://www.kaggle.
 ### Solution Statement
 The proposed solution to this problem is to apply Machine learning and Natural Language Processing techniques to process and classify the data(tweets) as **Real Disaster** or **Unreal Disaster**.
 
-Firstly, the tweets will be converted to lower case and tokenized into words. Then form a wordcloud based on the most occuring words. All tweets will be converted to numbers by using the index of the word in the wordcloud.
+Firstly, the tweets will be converted to lower case and tokenized into words. Then form a wordcloud based on the most occuring words. All tweets will be converted to numbers by using the index of the words in the WordCloud.
 Because we are dealing with a classification problem, either RNN or XGBoost model will be used for classification of tweets as real and unreal disasters.
 
 After training the model we are going to use the evaluation metrics described in later sections to analyse the performance of the model.
