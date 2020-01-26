@@ -4,7 +4,7 @@
 ## Real or Not? NLP with Disaster Tweets Challenge (Kaggle Competition)
 
 Molise Molefi  
-January 16, 2020
+January 16th, 2020
 
 ## Proposal
 ### Domain Background
