@@ -71,8 +71,8 @@ Prediction results are going to be evaluated using F1 score between the predicte
 * The evaluation will be done based on the Evaluation Metrics section above.
 
 ### Reference
-* [TowardsDataScience](https://towardsdatascience.com/accuracy-precision-recall-or-f1-331fb37c5cb9)
-* [Wikipedia](https://en.wikipedia.org/wiki/F1_score)
-* [Kaggle](https://www.kaggle.com/c/nlp-getting-started/overview/description)
-* [TheVerge](https://www.theverge.com/2019/2/7/18213567/twitter-to-stop-sharing-mau-as-users-decline-q4-2018-earnings)
-* [Dsayce](https://www.dsayce.com/social-media/tweets-day/)
+[1] Accuracy, Precision, Recall or F1? [TowardsDataScience](https://towardsdatascience.com/accuracy-precision-recall-or-f1-331fb37c5cb9)
+[2] F1 score [Wikipedia](https://en.wikipedia.org/wiki/F1_score)
+[3] Real or Not? NLP with Disaster Tweets [Kaggle](https://www.kaggle.com/c/nlp-getting-started/overview/description)
+[4]Twitter keeps losing monthly users, so it’s going to stop sharing how many [TheVerge](https://www.theverge.com/2019/2/7/18213567/twitter-to-stop-sharing-mau-as-users-decline-q4-2018-earnings)
+[5] The Number of tweets per day in 2019 [Dsayce](https://www.dsayce.com/social-media/tweets-day/)
